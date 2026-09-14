@@ -126,6 +126,13 @@
             margin: 25px 0;
         }
 
+        .section-divider {
+            border: 0;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.25);
+            margin: 25px 0;
+        }
+
         .section-title {
             font-size: 1.3rem;
             font-weight: 700;
@@ -268,17 +275,23 @@ async function showContent(tab) {
         box.innerHTML = html;
     } else if (tab === 'announcements') {
         box.className = "card";
-        box.innerHTML = `<h2>Announcements</h2><p>${liveData.announcement || "No announcements at this time."}</p>`;
+        box.innerHTML = `<h2>Announcements</h2><p>${liveData.announcement}</p>`;
     } else if (tab === 'achievements') {
         box.className = "card";
         box.innerHTML = `
             <h2>STEM Achievements</h2>
-            <div class="section-title">Poseidon</div><p>${liveData.achievements?.poseidon || "None"}</p><hr class="section-divider">
-            <div class="section-title">Archimedes</div><p>${liveData.achievements?.archimedes || "None"}</p><hr class="section-divider">
-            <div class="section-title">Hippocrates</div><p>${liveData.achievements?.hippocrates || "None"}</p>
+            <div class="section-title">Poseidon</div>
+            <p>${liveData.achievements.poseidon}</p>
+            <hr class="section-divider">
+            <div class="section-title">Archimedes</div>
+            <p>${liveData.achievements.archimedes}</p>
+            <hr class="section-divider">
+            <div class="section-title">Hippocrates</div>
+            <p>${liveData.achievements.hippocrates}</p>
         `;
     }
 }
 </script>
+
 </body>
 </html>
