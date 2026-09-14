@@ -95,7 +95,7 @@
         }
 
         .card {
-            background: #841010; /* Harmonious red tint derived from header palette */
+            background: #841010; 
             color: white;
             padding: 40px 30px;
             width: 80%;
@@ -113,7 +113,6 @@
             margin-top: 0;
         }
 
-        /* Ensures line breaks created by Shift+Enter/Enter are respected */
         .card p, .preserve-breaks {
             white-space: pre-wrap;
             word-wrap: break-word;
@@ -223,7 +222,6 @@
 </footer>
 
 <script>
-// JSONBin Configuration
 const BIN_ID = "6a8fa43fda38895dfe1602f8"; 
 
 const reviewers = [
@@ -236,7 +234,6 @@ const reviewers = [
     { title: "CHEMISTRY IN THE FIELD OF HEALTH AND SCIENCE", file: "reviewers/reviewers/CHEMISTRY-IN-THE-FIELD-OF-HEALTH-AND-SCIENCE.pdf" }
 ];
 
-// Fetches database data securely without providing or revealing private keys
 async function fetchBinData() {
     try {
         let response = await fetch(`https://jsonbin.io{BIN_ID}/latest`, {
