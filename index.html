@@ -1,294 +1,304 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>STEMArchive</title>
+  <title>STEMArchive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marykate&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      margin: 0;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Marykate&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    header {
+      background: #6b0c0c;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
 
-    <style>
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            margin: 0;
-            background: #f8fafc;
-            color: #1e293b;
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-        }
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin: 0 0 8px 0;
+    }
 
-        header {
-            background: #6b0c0c;
-            color: white;
-            text-align: center;
-            padding: 50px 20px;
-        }
+    header p {
+      font-size: 1.05rem;
+      font-weight: 500;
+      opacity: 0.9;
+      margin: 0;
+    }
 
-        header h1 {
-            font-size: 2.5rem;
-            font-weight: 800;
-            letter-spacing: -0.025em;
-            margin: 0 0 8px 0;
-        }
+    nav {
+      background: #440b13;
+      padding: 18px;
+      text-align: center;
+    }
 
-        header p {
-            font-size: 1.05rem;
-            font-weight: 500;
-            opacity: 0.9;
-            margin: 0;
-        }
+    nav a {
+      color: #f87171;
+      text-decoration: none;
+      margin: 0 18px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.025em;
+      transition: color 0.2s ease;
+    }
 
-        nav {
-            background: #440b13;
-            padding: 18px;
-            text-align: center;
-        }
+    nav a:hover {
+      color: #ffffff;
+    }
 
-        nav a {
-            color: #f87171;
-            text-decoration: none;
-            margin: 0 18px;
-            cursor: pointer;
-            font-weight: 600;
-            font-size: 0.95rem;
-            letter-spacing: 0.025em;
-            transition: color 0.2s ease;
-        }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
 
-        nav a:hover {
-            color: #ffffff;
-        }
+    .hero h2 {
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+    }
 
-        .hero {
-            text-align: center;
-            padding: 60px 20px;
-        }
+    .hero p {
+      color: #475569;
+      font-size: 1.05rem;
+    }
 
-        .hero h2 {
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            color: #0f172a;
-        }
+    .button {
+      background: #440b13;
+      color: white;
+      padding: 12px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      display: inline-block;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s ease;
+    }
 
-        .hero p {
-            color: #475569;
-            font-size: 1.05rem;
-        }
+    .button:hover {
+      background: #6b0c0c;
+    }
 
-        .button {
-            background: #440b13;
-            color: white;
-            padding: 12px 26px;
-            border-radius: 8px;
-            text-decoration: none;
-            display: inline-block;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            cursor: pointer;
-            font-family: inherit;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: background 0.2s ease;
-        }
+    .card {
+      background: #841010;
+      color: white;
+      padding: 40px 30px;
+      width: 80%;
+      max-width: 850px;
+      min-height: 380px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      margin: auto;
+    }
 
-        .button:hover {
-            background: #6b0c0c;
-        }
+    .card h2 {
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-top: 0;
+    }
 
-        .card {
-            background: #841010; 
-            color: white;
-            padding: 40px 30px;
-            width: 80%;
-            max-width: 850px;
-            min-height: 380px;
-            border-radius: 16px;
-            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
-            text-align: center;
-            margin: auto;
-        }
+    .card p,
+    .preserve-breaks {
+      white-space: pre-wrap;
+      word-wrap: break-word;
+    }
 
-        .card h2 {
-            font-weight: 800;
-            letter-spacing: -0.02em;
-            margin-top: 0;
-        }
+    .section-divider {
+      border: 0;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.25);
+      margin: 35px 0 25px 0;
+    }
 
-        .card p, .preserve-breaks {
-            white-space: pre-wrap;
-            word-wrap: break-word;
-        }
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 15px 0 15px 0;
+      color: #ffffff;
+    }
 
-        .section-divider {
-            border: 0;
-            height: 1px;
-            background: rgba(255, 255, 255, 0.25);
-            margin: 25px 0;
-        }
+    /* Specific Marykate Font Styling for Home Content */
+    .home-font {
+      font-family: 'Marykate', cursive, sans-serif !important;
+    }
 
-        .section-divider {
-            border: 0;
-            height: 1px;
-            background: rgba(255, 255, 255, 0.25);
-            margin: 25px 0;
-        }
+    .home-font p {
+      font-size: 1.35rem !important;
+      line-height: 1.7;
+    }
 
-        .section-title {
-            font-size: 1.3rem;
-            font-weight: 700;
-            margin: 15px 0 10px 0;
-            color: #ffffff;
-        }
+    .pdf-card {
+      background: white;
+      color: #0f172a;
+      padding: 24px;
+      margin: 20px auto;
+      width: 85%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
 
-        /* Specific Marykate Font Styling for Home Content */
-        .home-font {
-            font-family: 'Marykate', cursive, sans-serif !important;
-        }
+    .pdf-card h3 {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: -0.01em;
+      margin-top: 0;
+    }
 
-        .home-font p {
-            font-size: 1.35rem !important;
-            line-height: 1.7;
-        }
+    footer {
+      background: #440b13;
+      color: white;
+      text-align: center;
+      padding: 40px;
+      margin-top: 70px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      opacity: 0.9;
+    }
 
-        .pdf-card {
-            background: white;
-            color: #0f172a;
-            padding: 24px;
-            margin: 20px auto;
-            width: 85%;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-        }
-
-        .pdf-card h3 {
-            font-weight: 700;
-            font-size: 1.1rem;
-            letter-spacing: -0.01em;
-            margin-top: 0;
-        }
-
-        footer {
-            background: #440b13;
-            color: white;
-            text-align: center;
-            padding: 40px;
-            margin-top: 70px;
-            font-size: 0.9rem;
-            font-weight: 500;
-            opacity: 0.9;
-        }
-
-        textarea {
-            padding: 14px;
-            font-family: inherit;
-            font-size: 0.95rem;
-            border-radius: 8px;
-            border: 1px solid #cbd5e1;
-            outline: none;
-            resize: vertical;
-            box-sizing: border-box;
-            white-space: pre-wrap;
-            width: 100%;
-            margin-top: 10px;
-        }
-    </style>
+    textarea {
+      padding: 14px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      outline: none;
+      resize: vertical;
+      box-sizing: border-box;
+      white-space: pre-wrap;
+      width: 100%;
+      margin-top: 10px;
+    }
+  </style>
 </head>
-
 <body>
 
-<header>
+  <header>
     <h1>STEMArchive</h1>
     <p>Your Digital Repository of STEM Learning Resources</p>
-</header>
+  </header>
 
-<nav>
+  <nav>
     <a href="#" onclick="showContent('home'); return false;">Home</a>
     <a href="#" onclick="showContent('reviewers'); return false;">Reviewers</a>
     <a href="#" onclick="showContent('announcements'); return false;">Announcements</a>
     <a href="#" onclick="showContent('achievements'); return false;">STEM Achievements</a>
-</nav>
+  </nav>
 
-<div id="contentBox" class="card" style="display:none; margin:30px auto;"></div>
+  <div id="contentBox" class="card" style="display:none; margin:30px auto;"></div>
 
-<section class="hero">
+  <section class="hero">
     <h2>Access, Share, and Learn Together</h2>
     <p>Browse reviewers, notes, and study materials uploaded by STEM Officers.</p>
     <div style="text-align:center;">
-        <img src="logo.jpg" alt="STEM Club Logo" style="width:300px; margin-top:20px; border-radius:12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+      <img src="logo.jpg" alt="STEM Club Logo" style="width:300px; margin-top:20px; border-radius:12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
     </div>
-</section>
+  </section>
 
-<footer>
+  <footer>
     © 2026 STEMArchive | The Cabatuan National High School STEM Club
-</footer>
+  </footer>
 
-<script>
-const BIN_ID = "6a8fa43fda38895dfe1602f8"; 
+  <script>
+    const BIN_ID = "6a8fa43fda38895dfe1602f8";
+    
+    const reviewers = [
+      // Term 1 Reviewers
+      { term: "Term 1", title: "PHYSICAL EDUCATION", file: "reviewers/reviewers/PHYSICAL-EDUCATION (1).pdf" },
+      { term: "Term 1", title: "UNDERSTANDING CULTURE, SOCIETY AND POLITICS (UCSP)", file: "reviewers/reviewers/UNDERSTANDING-CULTURE-SOCIETY-AND-POLITICS-UCSP.pdf" },
+      { term: "Term 1", title: "MEDIA AND INFORMATION LITERACY", file: "reviewers/reviewers/MEDIA-AND-INFORMATION-LITERACY.pdf" },
+      { term: "Term 1", title: "PRACTICAL RESEARCH 2", file: "reviewers/reviewers/PRACTICAL-RESEARCH-2.pdf" },
+      { term: "Term 1", title: "INTRODUCTION TO THE PHILOSOPHY OF THE HUMAN PERSON", file: "reviewers/reviewers/INTRODUCTION-TO-THE-PHILOSOPHY-OF-THE-HUMAN-PERSON.pdf" },
+      { term: "Term 1", title: "PHYSICS IN THE FIELD OF ARCHITECTURE AND ENGINEERING", file: "reviewers/reviewers/PHYSICS-IN-THE-FIELD-OF-ARCHITECTURE-AND-ENGINEERING.pdf" },
+      { term: "Term 1", title: "CHEMISTRY IN THE FIELD OF HEALTH AND SCIENCE", file: "reviewers/reviewers/CHEMISTRY-IN-THE-FIELD-OF-HEALTH-AND-SCIENCE.pdf" },
+      
+      // Term 2 Examination Reviewers
+      { term: "Term 2", title: "FILIPINO SA PILING LARANG AKADEMIK", file: "reviewers/reviewers/FILIPINO-SA-PILING-LARANG-AKADEMIK.pdf" },
+      { term: "Term 2", title: "CHEMISTRY IN THE FIELD OF ENGINEERING AND ARCHITECTURE", file: "reviewers/reviewers/CHEMISTRY-IN-THE-FIELD-OF-ENGINEERING-AND-ARCHITECTURE.pdf" },
+      { term: "Term 2", title: "GENERAL PHYSICS 1", file: "reviewers/reviewers/GENERAL-PHYSICS-1.pdf" },
+      { term: "Term 2", title: "PHYSICAL EDUCATION 2", file: "reviewers/reviewers/PHYSICAL-EDUCATION-2.pdf" }
+    ];
 
-const reviewers = [
-    { title: "PHYSICAL EDUCATION", file: "reviewers/reviewers/PHYSICAL-EDUCATION (1).pdf" },
-    { title: "UNDERSTANDING CULTURE, SOCIETY AND POLITICS (UCSP)", file: "reviewers/reviewers/UNDERSTANDING-CULTURE-SOCIETY-AND-POLITICS-UCSP.pdf" },
-    { title: "MEDIA AND INFORMATION LITERACY", file: "reviewers/reviewers/MEDIA-AND-INFORMATION-LITERACY.pdf" },
-    { title: "PRACTICAL RESEARCH 2", file: "reviewers/reviewers/PRACTICAL-RESEARCH-2.pdf" },
-    { title: "INTRODUCTION TO THE PHILOSOPHY OF THE HUMAN PERSON", file: "reviewers/reviewers/INTRODUCTION-TO-THE-PHILOSOPHY-OF-THE-HUMAN-PERSON.pdf" },
-    { title: "PHYSICS IN THE FIELD of ARCHITECTURE AND ENGINEERING", file: "reviewers/reviewers/PHYSICS-IN-THE-FIELD-OF-ARCHITECTURE-AND-ENGINEERING.pdf" },
-    { title: "CHEMISTRY IN THE FIELD OF HEALTH AND SCIENCE", file: "reviewers/reviewers/CHEMISTRY-IN-THE-FIELD-OF-HEALTH-AND-SCIENCE.pdf" }
-];
-
-async function fetchBinData() {
-    try {
+    async function fetchBinData() {
+      try {
         let response = await fetch(`https://jsonbin.io{BIN_ID}/latest`, {
-            headers: { "X-Bin-Meta": "false" }
+          headers: { "X-Bin-Meta": "false" }
         });
         let result = await response.json();
         return result.record || result;
-    } catch (e) {
-        return { 
-            announcement: "Welcome back, STEMians! Check here regularly for new updates.", 
-            achievements: {
-                poseidon: "Updates coming soon.",
-                archimedes: "Updates coming soon.",
-                hippocrates: "Updates coming soon."
-            }
+      } catch (e) {
+        return {
+          announcement: "Welcome back, STEMians! Check here regularly for new updates.",
+          achievements: {
+            poseidon: "Updates coming soon.",
+            archimedes: "Updates coming soon.",
+            hippocrates: "Updates coming soon."
+          }
         };
+      }
     }
-}
 
-async function showContent(tab) {
-    const box = document.getElementById("contentBox");
-    box.style.display = "block";
-    box.innerHTML = "Loading contents...";
-    
-    let liveData = await fetchBinData();
+    async function showContent(tab) {
+      const box = document.getElementById("contentBox");
+      box.style.display = "block";
+      box.innerHTML = "Loading contents...";
 
-    if (tab === 'home') {
+      let liveData = await fetchBinData();
+
+      if (tab === 'home') {
         box.className = "card home-font";
         box.innerHTML = `<h2>Welcome STEMians!</h2><p>This is your centralized folder for reviewers and resources.</p>`;
-    } else if (tab === 'reviewers') {
+      } else if (tab === 'reviewers') {
         box.className = "card";
         let html = `<h2>Reviewers</h2>`;
-        reviewers.forEach(r => {
-            html += `<div class="pdf-card"><h3>${r.title}</h3><a href="${r.file}" class="button" target="_blank">Download PDF</a></div>`;
+        
+        // Render Term 1 Reviewers
+        const term1 = reviewers.filter(r => r.term === "Term 1");
+        term1.forEach(r => {
+          html += `<div class="pdf-card"><h3>${r.title}</h3><a href="${r.file}" class="button" target="_blank">Download PDF</a></div>`;
         });
+
+        // Divider for Term 2 Examination
+        html += `<hr class="section-divider"><div class="section-title">Term 2 Examination</div>`;
+
+        // Render Term 2 Reviewers
+        const term2 = reviewers.filter(r => r.term === "Term 2");
+        term2.forEach(r => {
+          html += `<div class="pdf-card"><h3>${r.title}</h3><a href="${r.file}" class="button" target="_blank">Download PDF</a></div>`;
+        });
+
         box.innerHTML = html;
-    } else if (tab === 'announcements') {
+      } else if (tab === 'announcements') {
         box.className = "card";
         box.innerHTML = `<h2>Announcements</h2><p>${liveData.announcement}</p>`;
-    } else if (tab === 'achievements') {
+      } else if (tab === 'achievements') {
         box.className = "card";
         box.innerHTML = `
-            <h2>STEM Achievements</h2>
-            <div class="section-title">Poseidon</div>
-            <p>${liveData.achievements.poseidon}</p>
-            <hr class="section-divider">
-            <div class="section-title">Archimedes</div>
-            <p>${liveData.achievements.archimedes}</p>
-            <hr class="section-divider">
-            <div class="section-title">Hippocrates</div>
-            <p>${liveData.achievements.hippocrates}</p>
+          <h2>STEM Achievements</h2>
+          <div class="section-title">Poseidon</div>
+          <p>${liveData.achievements.poseidon}</p>
+          <hr class="section-divider">
+          <div class="section-title">Archimedes</div>
+          <p>${liveData.achievements.archimedes}</p>
+          <hr class="section-divider">
+          <div class="section-title">Hippocrates</div>
+          <p>${liveData.achievements.hippocrates}</p>
         `;
+      }
     }
-}
-</script>
-
+  </script>
 </body>
 </html>
